@@ -1,0 +1,66 @@
+DAY 3
+
+Loops 
+
+It has a range to loop within itself until the condition is satisfied
+
+For Loop 
+While Loop 
+
+Nested Loops 
+For 
+
+*
+for i in range (2,5):
+    print("And")
+    for i in range (5):
+        print("or")
+        for x in range (3):
+            print("Hello World")
+*
+
+Functions :- def means default function 
+
+def work(a):
+    i = 5
+    if(i in range(a)):
+        print("i is in the range of 0 to 9")
+        for i in range(a):
+            print(i)
+    else:
+        print("i is not in the range of 0 to 9")
+work(10)
+
+In class Questions
+1. You are given a string python 
+Use a for loop to print each character on new line
+
+Ans:- 
+text = "python"
+
+for char in text:
+    print(char)
+
+
+2. You are given a list["red","blue","green"]
+Use a for loop to print the sentence 
+"I like <color>"for each color in the list 
+
+Ans:- 
+colors = ["red", "blue", "green"]
+
+for color in colors:
+    print(f"My fav color is {color}")
+
+
+
+DATA STRUCTURES 
+What is DS ?
+
+LIST AND TUPLES 
+
+Example of cube sized of football and marble 
+Example of Gulabjamun and Ice-Cream
+
+No HW for this day 
+Complete the HW of previous day on WhatsApp 

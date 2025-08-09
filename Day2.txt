@@ -1,0 +1,99 @@
+Python from variables to functions and 
+*if possible 
+
+RUST is faster than C and C is faster than Python 
+RUST>C>Python 
+
+Loops 
+for loops 
+ operators 
+Basic Hello World Program 
+ 
+Variables and Data types 
+
+what are Data types Types 
+int , String, Boolean, float , Character 
+
+Operators 
+ 
+Arithmetic Operators
+Addition +
+Subtraction -
+Exponent **
+Multiplication *  
+Division / 
+Modulus %
+
+
+Assignment Operator
+
+Comparison Operator
+is equals to 
+no equals to 
+greater than
+Smaller than
+
+
+Logical Operator 
+and 
+or 
+not 
+
+Indentation is Important and each block of code should be within the same indentation for a loop
+
+
+| A (Input) | B (Input) | `A and B` | `A or B` | `not A` | Description                                                  |
+| --------- | --------- | --------- | -------- | ------- | ------------------------------------------------------------ |
+| False     | False     | False     | False    | True    | Both are False → `and` & `or` are False, `not A` is True     |
+| False     | True      | False     | True     | True    | One True (B), `or` is True, `and` is False, `not A` is True  |
+| True      | False     | False     | True     | False   | One True (A), `or` is True, `and` is False, `not A` is False |
+| True      | True      | True      | True     | False   | Both are True → `and` & `or` are True, `not A` is False      |
+ 
+
+
+Conditional Statement 
+if , else and elif statement 
+
+
+
+Questions for HW
+Even odd
+ 
+Grade Calculator
+- 90 and above a 
+-80-89 B
+-70-79 C
+-60-69 D
+Below 60: F
+
+Leap year checker
+Find the Largest of Three Number
+
+Eligible to vote
+
+
+
+Password Strength Validator 
+
+
+
+
+
+Nested Grade Evaluation with Attendance
+-  Exam score 0 -100
+Attendance % 0- 100
+Pass if exam score >= 50 and attendance 
+
+
+Traffic Fine Calculator 
+Instead of $ use rupees 
+
+
+
+Multi level Loan Eligibility Checker 
+-Applicants age should be 21-60
+  Monthly income min 2500
+  
+
+
+

@@ -1,0 +1,48 @@
+45 days of Course 
+
+Syllabus 
+
+Module 1 
+1. Python Programming Basics
+2. Python Syntax, Data types, Variables 
+3. Control Structures
+4.
+5.
+
+Module 2 DSA
+
+
+Module 3 Software tools
+
+Module 4 Intro to Python libraries for AI
+
+Module 5 Data Visualization 
+
+Core Module 2
+
+Machine 
+Supervised
+Unsupervised
+Reinforcement
+Scikit 
+
+
+Core Module 3 
+Neural Networks 
+Gen AI
+LLM
+Fine tuning and Prompt Engineering
+
+
+Specialization Module 
+NLP 
+AI Ethics & Governance 
+Capstone Project - 3 Projects (Supervised , Unsupervised and Combination of both)
+
+
+Homework
+
+cs50 for python 
+
+
+
